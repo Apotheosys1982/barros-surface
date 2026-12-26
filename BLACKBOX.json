@@ -1,0 +1,168 @@
+{
+  "product": "BARROS Surface",
+  "release": "v0.1.0",
+  "date": "2026-12-26",
+  "work": "BRS-SURFACE-GENESIS-001",
+  "testedRuntime": "c534a21d1d7191905704c43e17e61d01ddd6389b",
+  "approvedDesign": "d4fb40659e02196f98564fb299875d7248156191",
+  "surface": {
+    "owner": "Apotheosys1982/barros-surface",
+    "tag": "v0.1.0",
+    "source": "src/",
+    "files": {
+      "components.jsx": "56822bdfc5a0e3ed36596e7fce08a976977987d58a3ae02ac040638442a9a286",
+      "patterns.css": "bba0f603d05ffbe54add501fd2d276e6b6815d9a0b0f487e7fba7e664bfaa553",
+      "tokens.css": "221d452ae822cec7b5f0f55e0d3901268e74daf7b9f0bdee5d83432cef88d788",
+      "workspace.css": "272e83cfe91a28fad7993e2076a621ecb01cfa217459ae80873e11ea44a90173"
+    }
+  },
+  "deployment": {
+    "url": "https://barros-surface.netlify.app",
+    "id": "6b303a578eb1e374471b89ba",
+    "files": [
+      {
+        "path": "assets/inter-latin-wght-normal-6JQDYOT4.woff2",
+        "bytes": 48368,
+        "sha256": "7607354f1c7c3affaa83d5efbc70b35528d5f4a9d2976f5537c21a5ffc9caa90",
+        "strippedHostingComment": false
+      },
+      {
+        "path": "assets/port-AO6MPCTI.webp",
+        "bytes": 548628,
+        "sha256": "cc685d256b8f12e09256fc24c9d6ddfea61e5de9c256c610d6dcd30e27412110",
+        "strippedHostingComment": false
+      },
+      {
+        "path": "index.css",
+        "bytes": 12994,
+        "sha256": "b57180b042cc88de2ac01100e1e000b1dcd13663620bd9d916b8def55b90dcf9",
+        "strippedHostingComment": false
+      },
+      {
+        "path": "index.html",
+        "bytes": 589,
+        "sha256": "ebd577db010ecd8ff7a311f6dcdba5f4f6c42f69011b1f9e8c36e440c20a0a94",
+        "strippedHostingComment": true
+      },
+      {
+        "path": "index.js",
+        "bytes": 245666,
+        "sha256": "3b78539c750ec3daa1276f88509ec829877e32e91c2fa3ce51eedff572735ea0",
+        "strippedHostingComment": false
+      },
+      {
+        "path": "notices.txt",
+        "bytes": 11023,
+        "sha256": "adf5f2d8405786a7961c085ec5f311625f37cb5ec4c382723ff16192036759cd",
+        "strippedHostingComment": false
+      }
+    ],
+    "headers": [
+      "form-action none",
+      "frame-ancestors none",
+      "no-referrer",
+      "nosniff"
+    ],
+    "restrictedPathChecks404": 5
+  },
+  "widths": [
+    1440,
+    1081,
+    1024,
+    768,
+    650,
+    390,
+    360,
+    320
+  ],
+  "liveChecks": [
+    {
+      "theme": "light",
+      "ratios": {
+        "ink/paper": 15.45,
+        "muted/paper": 6.5,
+        "muted/canvas": 6.03,
+        "accent/soft": 8.08,
+        "on-solid/solid": 8.64,
+        "attention/warn-bg": 7.23,
+        "alt/alt-bg": 7.84,
+        "accent/paper": 9.32,
+        "focus/paper": 5.5
+      }
+    },
+    {
+      "theme": "dark",
+      "ratios": {
+        "ink/paper": 16.98,
+        "muted/paper": 10.38,
+        "muted/canvas": 9.02,
+        "accent/soft": 6.98,
+        "on-solid/solid": 8.9,
+        "attention/warn-bg": 6.93,
+        "alt/alt-bg": 8.19,
+        "accent/paper": 11.15,
+        "focus/paper": 11.15
+      }
+    },
+    {
+      "origin": "https://barros-surface.netlify.app",
+      "checks": [
+        "Search, keyboard access, read-only assistant and unresolved hold",
+        "Correction, cancel, approve, 2 local receipts and record return",
+        "Themes, reload cleared state, navigation and review at eight widths"
+      ],
+      "errors": [],
+      "requests": 11,
+      "chrome": "159.0.8154.113"
+    }
+  ],
+  "localChecks": [
+    {
+      "theme": "light",
+      "ratios": {
+        "ink/paper": 15.45,
+        "muted/paper": 6.5,
+        "muted/canvas": 6.03,
+        "accent/soft": 8.08,
+        "on-solid/solid": 8.64,
+        "attention/warn-bg": 7.23,
+        "alt/alt-bg": 7.84,
+        "accent/paper": 9.32,
+        "focus/paper": 5.5
+      }
+    },
+    {
+      "theme": "dark",
+      "ratios": {
+        "ink/paper": 16.98,
+        "muted/paper": 10.38,
+        "muted/canvas": 9.02,
+        "accent/soft": 6.98,
+        "on-solid/solid": 8.9,
+        "attention/warn-bg": 6.93,
+        "alt/alt-bg": 8.19,
+        "accent/paper": 11.15,
+        "focus/paper": 11.15
+      }
+    },
+    {
+      "origin": "http://127.0.0.1:4186",
+      "checks": [
+        "Search, keyboard access, read-only assistant and unresolved hold",
+        "Correction, cancel, approve, 2 local receipts and record return",
+        "Themes, reload cleared state, navigation and review at eight widths"
+      ],
+      "errors": [],
+      "requests": 11,
+      "chrome": "159.0.8154.113"
+    }
+  ],
+  "cleanBuild": "Locked installation from npm cache. Dist matched the isolated release build.",
+  "limits": [
+    "Desktop Chrome and responsive viewport testing only",
+    "No physical iPhone or assistive technology acceptance",
+    "Temporary synthetic environment",
+    "No external transaction or live model"
+  ],
+  "recovery": "See release source-inventory.json for the final documentation and test-inclusive commit. See SHA256SUMS for asset digests."
+}

@@ -5,6 +5,7 @@ const origin = process.env.DEMO_URL || "http://127.0.0.1:4186";
 const browser = await chromium.launch({ channel: "chrome" });
 const page = await browser.newPage({ viewport: { width: 1440, height: 950 } });
 page.setDefaultTimeout(7000);
+if (process.env.DEMO_URL) page.setDefaultNavigationTimeout(90000);
 const errors = [],
   checks = [],
   requests = [];
@@ -23,6 +24,21 @@ async function shot(name) {
   await page.evaluate(() => document.fonts.ready);
   if (process.env.SHOTS) {
     fs.mkdirSync(process.env.SHOTS, { recursive: true });
+    await page.evaluate(async () => {
+      await document.fonts.ready;
+      const banner = document.querySelector(".brief");
+      if (banner) {
+        const src = getComputedStyle(banner).backgroundImage
+          .split('url("')[1]?.split('")')[0];
+        if (!src) throw Error("Missing briefing illustration");
+        const image = new Image();
+        image.src = src;
+        await image.decode();
+      }
+      await new Promise((done) =>
+        requestAnimationFrame(() => requestAnimationFrame(() => done())),
+      );
+    });
     await page.screenshot({ path: process.env.SHOTS + "/" + name + ".png" });
   }
 }
