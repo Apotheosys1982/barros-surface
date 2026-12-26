@@ -7,7 +7,7 @@
 
 **The presentation standard for BARROS professional applications.** Share navigation, typography and review controls while each application keeps its own records, intelligence and authority.
 
-**[Open the component gallery](https://barros-surface.netlify.app/)** · [Try ClaimsForge](https://barros-claimsforge.netlify.app/) · [Read the contract](ARCHITECTURE.md) · [View the adoption registry](ADOPTION.md)
+**[Open the component gallery](https://barros-surface.netlify.app/)** · [Try ClaimsForge](https://barros-claimsforge.netlify.app/) · [Read the contract](ARCHITECTURE.md) · [Explore the eight product workspaces](ADOPTION.md)
 
 ![Surface gallery with navigation, a briefing, workspace patterns and selected evidence](docs/screenshots/desktop.png)
 
