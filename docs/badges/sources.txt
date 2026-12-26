@@ -1,0 +1,5 @@
+https://shieldcn.dev/docs
+version.svg  https://shieldcn.dev/badge/release-v0.1.0-166755.svg?logo=github
+demo.svg  https://shieldcn.dev/badge/gallery-live-166755.svg?logo=netlify
+themes.svg  https://shieldcn.dev/badge/themes-light%20%2B%20dark-202a29.svg?logo=css
+skills.svg  https://shieldcn.dev/badge/skills-10-202a29.svg?logo=githubactions

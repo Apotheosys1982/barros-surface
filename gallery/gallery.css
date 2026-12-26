@@ -1,0 +1,88 @@
+@font-face {
+  font-family: Inter;
+  src: url("../node_modules/@fontsource-variable/inter/files/inter-latin-wght-normal.woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+:root {
+  --brief-art: url(./port.webp);
+}
+.gallery {
+  display: grid;
+  gap: var(--gap);
+}
+.gallery .brief {
+  margin: 0;
+}
+.gallery h3 {
+  margin-block: 12px;
+}
+.gallery .panel p:last-child {
+  margin-bottom: 0;
+}
+.palette {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(126px, 1fr));
+  gap: 14px;
+  margin: 24px 0;
+}
+.palette span::before {
+  display: block;
+  height: 68px;
+  border: 1px solid var(--line);
+  background: var(--swatch);
+  border-radius: 9px;
+  margin-bottom: 8px;
+  content: "";
+}
+.palette span:nth-child(1) {
+  --swatch: var(--solid);
+}
+.palette span:nth-child(2) {
+  --swatch: var(--ink);
+}
+.palette span:nth-child(3) {
+  --swatch: var(--soft);
+}
+.palette span:nth-child(4) {
+  --swatch: var(--canvas);
+}
+.palette span:nth-child(5) {
+  --swatch: var(--review);
+}
+.palette span:nth-child(6) {
+  --swatch: var(--paper);
+}
+.gallery .record {
+  padding: 14px 0;
+}
+.gallery .order-row {
+  grid-template-columns: 1.12fr 1.3fr 1fr 15px;
+}
+.gallery button.order-row strong {
+  font-size: inherit;
+}
+.gallery .actions {
+  flex-wrap: wrap;
+  justify-content: flex-start;
+}
+.brand {
+  font-size: 19px;
+}
+.palette small {
+  font-family: monospace;
+}
+@media (max-width: 650px) {
+  .gallery .order-row {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+  .gallery .order-row svg {
+    display: none;
+  }
+  .gallery .brief p {
+    max-width: 95%;
+  }
+  .small-brand {
+    font-size: 16px;
+  }
+}

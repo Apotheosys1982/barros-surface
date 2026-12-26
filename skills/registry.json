@@ -1,0 +1,65 @@
+{
+  "version": "0.1.0",
+  "skills": [
+    {
+      "name": "barros-surface-implement",
+      "scope": "Implement a professional BARROS workspace with the approved Surface foundation.",
+      "path": "skills/barros-surface-implement/SKILL.md",
+      "sha256": "afd13def7e19d49e8ffe75bc019c9bbafd17665a363e9d7f46e11cbc983a7989"
+    },
+    {
+      "name": "barros-surface-migrate",
+      "scope": "Migrate an existing BARROS application while preserving its qualified workflow.",
+      "path": "skills/barros-surface-migrate/SKILL.md",
+      "sha256": "ebd78da1b14d3a3682f0744695c6cec25e5b71544628ef7ac4e4da7782dd5a1e"
+    },
+    {
+      "name": "barros-surface-responsive",
+      "scope": "Qualify responsive Surface navigation, tables and evidence views.",
+      "path": "skills/barros-surface-responsive/SKILL.md",
+      "sha256": "d36f03b34627b0129028ea81dbd43e7063b5e289b1128a1777d281d3b9832678"
+    },
+    {
+      "name": "barros-surface-accessibility",
+      "scope": "Check accessible BARROS components, focus behavior and semantic contrast.",
+      "path": "skills/barros-surface-accessibility/SKILL.md",
+      "sha256": "ccd582856f68d8100be4984e4c0f493f1dde4271ace049ad0418734d810f0a95"
+    },
+    {
+      "name": "barros-surface-assistant",
+      "scope": "Connect a contextual assistant without expanding its authority.",
+      "path": "skills/barros-surface-assistant/SKILL.md",
+      "sha256": "1c63e41c15b92b105362ceacc541af689d11ace67f899bacb42b613c8023533a"
+    },
+    {
+      "name": "barros-surface-authorization",
+      "scope": "Test review, human confirmation and execution receipts in Surface.",
+      "path": "skills/barros-surface-authorization/SKILL.md",
+      "sha256": "8ef5f1930dc68d83b95e4e453602127b8321a48ba6c208e46f3604d6bb8844f4"
+    },
+    {
+      "name": "barros-surface-visual-regression",
+      "scope": "Compare an updated BARROS interface with the accepted visual checkpoint.",
+      "path": "skills/barros-surface-visual-regression/SKILL.md",
+      "sha256": "e0e92ca861643cdc004f475ab0e53dfd2c782301eb13eae17f1b1ffbe9b05dc0"
+    },
+    {
+      "name": "barros-surface-compliance",
+      "scope": "Audit a BARROS consumer against the Surface component contract.",
+      "path": "skills/barros-surface-compliance/SKILL.md",
+      "sha256": "ab24c873acb23a5a42ebf05cf42a08ef811c2f44c5126c40ba0f0dedc13cd458"
+    },
+    {
+      "name": "barros-surface-illustration",
+      "scope": "Adapt Surface artwork to an authorized product domain.",
+      "path": "skills/barros-surface-illustration/SKILL.md",
+      "sha256": "553f29466abc05b50757299cbe31342b96de3d35a6a7e72ca9506612fe645114"
+    },
+    {
+      "name": "barros-surface-recovery",
+      "scope": "Release and independently reconstruct a Surface-based candidate.",
+      "path": "skills/barros-surface-recovery/SKILL.md",
+      "sha256": "9afd7892695e33bf612d92f20da69b6df3a923dd48ded82d29a4b1b9e7cd13fa"
+    }
+  ]
+}
