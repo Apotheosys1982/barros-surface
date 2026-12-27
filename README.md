@@ -36,3 +36,11 @@ npm start
 Open [127.0.0.1:4186](http://127.0.0.1:4186). Run `npm test` in another shell with Chrome available. Stop the server with Control+C.
 
 [Verification](BLACKBOX.md) · [Recovery](RECOVERY.md) · [Changelog](CHANGELOG.md) · [Evaluation license](LICENSE) · [Notices](NOTICE.md)
+
+## Public presentation
+
+[Open Surface](https://barros-surface.netlify.app/) · [Install identity and release notes](presentation/RELEASE.md)
+
+[![Public preview for Surface](presentation/files/barros-card-871b4c82e1.jpg)](https://barros-surface.netlify.app/)
+
+[Five release checks and portfolio galleries](PRESENTATION.md)

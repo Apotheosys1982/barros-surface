@@ -37,3 +37,5 @@ const notices = [
   );
 });
 fs.writeFileSync("dist/notices.txt", notices.join("\n\n"));
+import presentPublicIdentity from "./presentation/install.mjs";
+presentPublicIdentity("dist");

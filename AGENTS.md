@@ -18,3 +18,9 @@ Run npm ci --ignore-scripts, npm run build and npm start. In another shell run n
 - [Audit a BARROS consumer against the Surface component contract.](skills/barros-surface-compliance/SKILL.md)
 - [Adapt Surface artwork to an authorized product domain.](skills/barros-surface-illustration/SKILL.md)
 - [Release and independently reconstruct a Surface-based candidate.](skills/barros-surface-recovery/SKILL.md)
+
+## Public presentation
+
+Apply the [Surface v0.1.0 presentation gate](https://github.com/Apotheosys1982/barros-surface/blob/main/PRESENTATION.md) before closing any public release. Verify the linked demo, desktop and mobile task, installed identity, server-delivered social preview and GitHub presentation. Run the Surface negative controls and compare live bytes against the approved build. Preserve runtime ownership and private boundaries.
+
+Run `python3 -B tools/test_presentation.py` and follow [PRESENTATION.md](PRESENTATION.md).
